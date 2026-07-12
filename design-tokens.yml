@@ -1,0 +1,102 @@
+# ==========================================
+# Fabricville Premium Furnishing Design System
+# Design Tokens — v1.0
+# ==========================================
+
+# ── Brand Identity ─────────────────────────
+brand:
+  name: Fabricville
+  descriptor: Premium Furnishing
+  tagline: ""
+  location: Anand, Gujarat, India
+  heritage: Over 20 Years
+  trust: Trusted Across India
+  sister_brand: Demodes
+
+# ── Color Palette ──────────────────────────
+colors:
+  primary:
+    - name: "Fabricville Gold"
+      hex: "#C9A84C"
+      description: "Primary brand color — premium, warmth, luxury"
+    - name: "Fabricville Deep Teal"
+      hex: "#1A3C3A"
+      description: "Secondary — sophistication, depth"
+  neutral:
+    - name: "Ivory White"
+      hex: "#F5F0E8"
+      description: "Backgrounds, light spaces"
+    - name: "Charcoal"
+      hex: "#2C2C2C"
+      description: "Body text, primary typography"
+    - name: "Warm Grey"
+      hex: "#8C8C8C"
+      description: "Secondary text, subtle elements"
+  accent:
+    - name: "Copper"
+      hex: "#B87333"
+      description: "CTA buttons, highlights, decorative accents"
+
+# ── Typography ─────────────────────────────
+typography:
+  heading_font: "Playfair Display"
+  body_font: "Inter"
+  scale:
+    - level: "h1"
+      size: "48px"
+      weight: 700
+      line_height: 1.2
+    - level: "h2"
+      size: "36px"
+      weight: 700
+      line_height: 1.3
+    - level: "h3"
+      size: "28px"
+      weight: 600
+      line_height: 1.4
+    - level: "body"
+      size: "16px"
+      weight: 400
+      line_height: 1.6
+    - level: "small"
+      size: "14px"
+      weight: 400
+      line_height: 1.5
+
+# ── Spacing ────────────────────────────────
+spacing:
+  unit: 8px
+  scale:
+    xs: 8px
+    sm: 16px
+    md: 24px
+    lg: 32px
+    xl: 48px
+    xxl: 64px
+
+# ── Border Radius ──────────────────────────
+border_radius:
+  none: 0px
+  small: 4px
+  medium: 8px
+  large: 16px
+  full: 9999px
+
+# ── Shadows ────────────────────────────────
+shadows:
+  card: "0 2px 8px rgba(0,0,0,0.08)"
+  elevated: "0 4px 16px rgba(0,0,0,0.12)"
+  modal: "0 8px 32px rgba(0,0,0,0.16)"
+
+# ── Products (for UI reference) ────────────
+products:
+  - name: "Bespoke Curtains & Blinds"
+    icon: "curtains"
+  - name: "Rugs & Carpets"
+    icon: "rug"
+  - name: "Premium Wooden Flooring"
+    icon: "flooring"
+  - name: "Bed Linen & Mattresses"
+    icon: "bed"
+  - name: "Wallpapers"
+    icon: "wallpaper"
