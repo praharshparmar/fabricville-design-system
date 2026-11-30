@@ -1,0 +1,54 @@
+{
+  "v": 3,
+  "assetGroups": {
+    "collateral": {
+      "files": {},
+      "name": "collateral",
+      "order": []
+    },
+    "imagery": {
+      "files": {},
+      "name": "imagery",
+      "order": []
+    },
+    "logo": {
+      "files": {},
+      "name": "logo",
+      "order": []
+    },
+    "notes": {
+      "files": {},
+      "name": "notes",
+      "order": []
+    }
+  },
+  "blobs": {},
+  "createdOnFiles": {
+    "at": "2026-10-05T06:01:42.398Z",
+    "v": 1
+  },
+  "docs": {
+    "readme": "project/README.md",
+    "sections": []
+  },
+  "editing": "off",
+  "groups": [
+    "collateral",
+    "imagery",
+    "logo",
+    "notes"
+  ],
+  "layout": "files",
+  "libraries": [],
+  "namespace": "FabricvilleDesignSystem_2dacda",
+  "sections": {},
+  "source": {
+    "app": "claude-design",
+    "exportedAt": "2026-10-05T06:01:42.398Z",
+    "map": "project/migration-map.json",
+    "projectId": "2dacda22-0f21-4722-b266-2c076704dc1d",
+    "url": "https://claude.ai/design/p/2dacda22-0f21-4722-b266-2c076704dc1d",
+    "v": 1
+  },
+  "title": "Fabricville Design System"
+}

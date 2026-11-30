@@ -1,0 +1,19 @@
+<!-- @dsCard group="Colors" viewport="700x180" name="Semantic Tokens" subtitle="Backgrounds, foregrounds, borders, states — reference these, not raw hexes" -->
+<link rel="stylesheet" href="../styles.css">
+<style>
+  body{margin:0;font-family:var(--font-ui);background:var(--color-bg);padding:16px;box-sizing:border-box}
+  .grid{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+  .cell{border-radius:var(--radius-sm);padding:10px;font-size:10px;letter-spacing:0.04em;height:60px;display:flex;flex-direction:column;justify-content:flex-end;border:1px solid var(--color-border)}
+</style>
+<div class="grid">
+  <div class="cell" style="background:var(--color-bg)">--color-bg</div>
+  <div class="cell" style="background:var(--color-bg-subtle)">--color-bg-subtle</div>
+  <div class="cell" style="background:var(--color-bg-brand);color:#fff;border:none">--color-bg-brand</div>
+  <div class="cell" style="background:var(--color-bg-deep);color:#fff;border:none">--color-bg-deep</div>
+  <div class="cell" style="background:var(--color-accent);color:#fff;border:none">--color-accent</div>
+  <div class="cell" style="background:#fff;color:var(--color-fg)">--color-fg</div>
+  <div class="cell" style="background:#fff;color:var(--color-fg-muted)">--color-fg-muted</div>
+  <div class="cell" style="background:#fff;color:var(--color-fg-subtle)">--color-fg-subtle</div>
+  <div class="cell" style="background:#fff;color:var(--color-error)">--color-error</div>
+  <div class="cell" style="background:#fff;color:var(--color-success)">--color-success</div>
+</div>

@@ -1,0 +1,84 @@
+/* ============================================================
+   FABRICVILLE — Color Tokens
+   Source of truth: Fabricville Webpage/colors_and_type.css
+   (the most developed, already-in-use token set found in the
+   attached materials — richer than the earlier design-tokens.yml
+   draft in the praharshparmar/fabricville-design-system repo)
+   ============================================================ */
+
+:root {
+  /* ── Brand Brown — the signature Fabricville colour ── */
+  --fv-brown-900: #2A1C14;
+  --fv-brown-800: #3E2C22;
+  --fv-brown-700: #5A3F30;
+  --fv-brown-600: #6B4E3C;
+  --fv-brown-500: #7D6651;   /* PRIMARY — logo background, brand buttons */
+  --fv-brown-400: #9C887A;
+  --fv-brown-300: #B8A898;
+  --fv-brown-200: #D5CAC0;
+  --fv-brown-100: #EDE6DE;
+  --fv-brown-50:  #F5EFE6;
+
+  /* ── Gold — accent, decorative, hover ── */
+  --fv-gold-700: #9B7A3C;
+  --fv-gold-500: #C9A870;
+  --fv-gold-300: #E2CB9E;
+  --fv-gold-100: #F5EDDA;
+
+  /* ── Sage — secondary accent (from product imagery) ── */
+  --fv-sage-700: #5A6E59;
+  --fv-sage-500: #8B9E8A;
+  --fv-sage-300: #B8C9B7;
+  --fv-sage-100: #E8F0E7;
+
+  /* ── Navy — tertiary accent (Kalakriti heritage range) ── */
+  --fv-navy-900: #0F1C30;
+  --fv-navy-700: #1E2D4A;
+  --fv-navy-500: #2D4266;
+  --fv-navy-300: #7085A6;
+  --fv-navy-100: #CDD6E8;
+
+  /* ── Neutrals — warm ── */
+  --fv-white:    #FAFAF8;
+  --fv-cream:    #F5EFE6;
+  --fv-linen:    #EDE6DC;
+  --fv-stone:    #D5C8BB;
+  --fv-pebble:   #B8A898;
+  --fv-charcoal: #4A3F38;
+  --fv-ink:      #1A1614;
+
+  /* ============================================================
+     SEMANTIC COLOR TOKENS
+     ============================================================ */
+
+  /* Backgrounds */
+  --color-bg:           var(--fv-white);
+  --color-bg-subtle:    var(--fv-cream);
+  --color-bg-brand:     var(--fv-brown-500);
+  --color-bg-deep:      var(--fv-brown-800);
+
+  /* Foregrounds */
+  --color-fg:           var(--fv-ink);
+  --color-fg-muted:     var(--fv-charcoal);
+  --color-fg-subtle:    var(--fv-brown-400);
+  --color-fg-on-brand:  #FFFFFF;
+  --color-fg-on-cream:  var(--fv-brown-800);
+
+  /* Brand */
+  --color-brand:        var(--fv-brown-500);
+  --color-brand-hover:  var(--fv-brown-600);
+  --color-brand-active: var(--fv-brown-700);
+  --color-accent:       var(--fv-gold-500);
+  --color-accent-hover: var(--fv-gold-700);
+
+  /* Borders */
+  --color-border:       var(--fv-brown-100);
+  --color-border-muted: var(--fv-linen);
+  --color-border-brand: var(--fv-brown-500);
+
+  /* States */
+  --color-focus:        var(--fv-gold-500);
+  --color-disabled:     var(--fv-brown-200);
+  --color-error:        #A0432A;
+  --color-success:      var(--fv-sage-700);
+}

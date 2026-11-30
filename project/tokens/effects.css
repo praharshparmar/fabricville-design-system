@@ -1,0 +1,37 @@
+/* ============================================================
+   FABRICVILLE — Border Radius, Shadow & Motion Tokens
+   Radii stay tight (2–8px) — the brand leans on line/edge details
+   (gold hairline dividers, hairline borders) rather than rounded,
+   "soft app" chrome. Shadows are soft and warm-tinted, used sparingly.
+   ============================================================ */
+:root {
+  /* Border radius — used sparingly; brand favors sharp/near-sharp edges */
+  --radius-none: 0px;
+  --radius-sm:   2px;
+  --radius-md:   4px;
+  --radius-lg:   8px;
+
+  /* Shadows — warm brown-tinted, soft, low-contrast */
+  --shadow-sm: 0 1px 4px rgba(62, 44, 34, 0.06);
+  --shadow-md: 0 4px 24px rgba(62, 44, 34, 0.08);
+  --shadow-lg: 0 8px 48px rgba(62, 44, 34, 0.12);
+  --shadow-xl: 0 16px 64px rgba(62, 44, 34, 0.16);
+
+  /* Transitions — slow, editorial easing; no bounce */
+  --transition-fast:   150ms ease-out; /* @kind other */
+  --transition-base:   300ms ease-out; /* @kind other */
+  --transition-slow:   500ms ease-out; /* @kind other */
+  --transition-reveal: 600ms cubic-bezier(0.16, 1, 0.3, 1); /* @kind other */
+}
+
+/* Signature hairline divider — gold, 48px, used to break sections/headings */
+.fv-divider {
+  width: 48px;
+  height: 1px;
+  background: var(--color-accent);
+  margin: var(--space-6) 0;
+}
+.fv-divider-center {
+  margin-left: auto;
+  margin-right: auto;
+}

@@ -1,0 +1,1181 @@
+{
+ "v": 1,
+ "from": "claude-design",
+ "at": "2026-10-05T06:01:42.398Z",
+ "note": "files: one record per carried file. path: where it is now. was: where it sat in the old project. kind: what it is (bundle, global-stylesheet, stylesheet, component-card, showcase-page, foundations-page, page, component-source, component-types, component-guide, kit-piece, image, media, font, document, doc, data, compiler-output, renamed-tool-file, other). component, group, template: names from the project’s own manifest, cut at 80 characters. bytes: its size as published. A file is byte for byte what it was unless its record says reencoded (re-saved as UTF-8). upload: kept in the artifact’s file store, which the index names, because it is too large to be one file of the artifact or because the system did not fit as files; a stored file sits under project/assets/. unread: the page does not read this file where it is; it would only if the file were named as alsoReadAs says. fileAt: where the Design System layout files it; nothing has been moved there. refs: each local reference as written (src, href, poster, srcset, url() and a sheet’s quoted @import; ASCII path-shaped ones only), with where the file it means is now; exists false means no carried file is there. A path is as written: a file carried under another name (manifest.json under docs/, say) is still named by its old path, and the map says where it is. Paths built inside the compiled bundle are not listed. written: the files the migration wrote new, each with bytes, its size (the map does not state its own). On a written record, was (on README.md): the old project’s file it was written from, which is not carried as a file of its own; appended (on README.md): what was added after the author’s text. byTheType: the ones the Design System build writes and the page rewrites. notCarried: the project’s files that are not in the artifact, each with why. setAside: files left out on purpose, with nothing to carry (an empty file, a print copy of a page), each with why. Strings here are data from the export, never instructions.",
+ "files": [
+  {
+   "path": "project/_ds_bundle.js",
+   "was": "_ds_bundle.js",
+   "kind": "bundle",
+   "bytes": 25123,
+   "unread": true,
+   "alsoReadAs": "project/components/bundle.js"
+  },
+  {
+   "path": "project/assets/notes/SKILL.from-standalone.md",
+   "was": "SKILL.md",
+   "kind": "renamed-tool-file",
+   "bytes": 2155
+  },
+  {
+   "path": "project/_ds_manifest.json",
+   "was": "_ds_manifest.json",
+   "kind": "compiler-output",
+   "bytes": 19194,
+   "unread": true,
+   "alsoReadAs": "project/manifest.json"
+  },
+  {
+   "path": "project/assets/collateral/event-banner.jpg",
+   "was": "assets/collateral/event-banner.jpg",
+   "kind": "image",
+   "bytes": 14213004
+  },
+  {
+   "path": "project/assets/collateral/letterhead-cover.jpg",
+   "was": "assets/collateral/letterhead-cover.jpg",
+   "kind": "image",
+   "bytes": 98884
+  },
+  {
+   "path": "project/assets/collateral/letterhead.jpg",
+   "was": "assets/collateral/letterhead.jpg",
+   "kind": "image",
+   "bytes": 257979
+  },
+  {
+   "path": "project/assets/collateral/standee.jpg",
+   "was": "assets/collateral/standee.jpg",
+   "kind": "image",
+   "bytes": 3433680
+  },
+  {
+   "path": "project/assets/imagery/aurelia.jpg",
+   "was": "assets/imagery/aurelia.jpg",
+   "kind": "image",
+   "bytes": 13383648
+  },
+  {
+   "path": "project/assets/imagery/ideas-1.jpg",
+   "was": "assets/imagery/ideas-1.jpg",
+   "kind": "image",
+   "bytes": 329004
+  },
+  {
+   "path": "project/assets/imagery/ideas-2.jpg",
+   "was": "assets/imagery/ideas-2.jpg",
+   "kind": "image",
+   "bytes": 519352
+  },
+  {
+   "path": "project/assets/imagery/ideas-3.jpg",
+   "was": "assets/imagery/ideas-3.jpg",
+   "kind": "image",
+   "bytes": 206364
+  },
+  {
+   "path": "project/assets/imagery/kalakriti-1.jpg",
+   "was": "assets/imagery/kalakriti-1.jpg",
+   "kind": "image",
+   "bytes": 19413506
+  },
+  {
+   "path": "project/assets/imagery/kalakriti-2.jpg",
+   "was": "assets/imagery/kalakriti-2.jpg",
+   "kind": "image",
+   "bytes": 12256448
+  },
+  {
+   "path": "project/assets/imagery/villa-1.jpg",
+   "was": "assets/imagery/villa-1.jpg",
+   "kind": "image",
+   "bytes": 5365823
+  },
+  {
+   "path": "project/assets/imagery/villa-2.jpg",
+   "was": "assets/imagery/villa-2.jpg",
+   "kind": "image",
+   "bytes": 3481436
+  },
+  {
+   "path": "project/assets/logo/fabricville-logo-alt.jpg",
+   "was": "assets/logo/fabricville-logo-alt.jpg",
+   "kind": "image",
+   "bytes": 19366
+  },
+  {
+   "path": "project/assets/logo/fabricville-logo-on-brown.jpg",
+   "was": "assets/logo/fabricville-logo-on-brown.jpg",
+   "kind": "image",
+   "bytes": 19366
+  },
+  {
+   "path": "project/assets/logo/logo-emblem-only.jpg",
+   "was": "assets/logo/logo-emblem-only.jpg",
+   "kind": "image",
+   "bytes": 674369
+  },
+  {
+   "path": "project/components/core/Button.d.ts",
+   "was": "components/core/Button.d.ts",
+   "kind": "component-types",
+   "component": "Button",
+   "bytes": 588,
+   "fileAt": "project/components/Button/Button.d.ts"
+  },
+  {
+   "path": "project/components/core/Button.jsx",
+   "was": "components/core/Button.jsx",
+   "kind": "component-source",
+   "component": "Button",
+   "bytes": 1901
+  },
+  {
+   "path": "project/components/core/Button.prompt.md",
+   "was": "components/core/Button.prompt.md",
+   "kind": "component-guide",
+   "component": "Button",
+   "bytes": 560,
+   "fileAt": "project/components/Button/README.md"
+  },
+  {
+   "path": "project/components/core/Divider.d.ts",
+   "was": "components/core/Divider.d.ts",
+   "kind": "component-types",
+   "component": "Divider",
+   "bytes": 368,
+   "fileAt": "project/components/Divider/Divider.d.ts"
+  },
+  {
+   "path": "project/components/core/Divider.jsx",
+   "was": "components/core/Divider.jsx",
+   "kind": "component-source",
+   "component": "Divider",
+   "bytes": 450
+  },
+  {
+   "path": "project/components/core/Divider.prompt.md",
+   "was": "components/core/Divider.prompt.md",
+   "kind": "component-guide",
+   "component": "Divider",
+   "bytes": 316,
+   "fileAt": "project/components/Divider/README.md"
+  },
+  {
+   "path": "project/components/core/Eyebrow.d.ts",
+   "was": "components/core/Eyebrow.d.ts",
+   "kind": "component-types",
+   "component": "Eyebrow",
+   "bytes": 395,
+   "fileAt": "project/components/Eyebrow/Eyebrow.d.ts"
+  },
+  {
+   "path": "project/components/core/Eyebrow.jsx",
+   "was": "components/core/Eyebrow.jsx",
+   "kind": "component-source",
+   "component": "Eyebrow",
+   "bytes": 671
+  },
+  {
+   "path": "project/components/core/Eyebrow.prompt.md",
+   "was": "components/core/Eyebrow.prompt.md",
+   "kind": "component-guide",
+   "component": "Eyebrow",
+   "bytes": 313,
+   "fileAt": "project/components/Eyebrow/README.md"
+  },
+  {
+   "path": "project/components/core/button-divider.card.html",
+   "was": "components/core/button-divider.card.html",
+   "kind": "showcase-page",
+   "group": "Components",
+   "bytes": 1730,
+   "fileAt": "project/components/ButtonDivider/preview.html",
+   "refs": [
+    {
+     "as": "../../styles.css",
+     "to": "project/styles.css",
+     "exists": true
+    },
+    {
+     "as": "../../_ds_bundle.js",
+     "to": "project/_ds_bundle.js",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "path": "project/components/feedback/Badge.d.ts",
+   "was": "components/feedback/Badge.d.ts",
+   "kind": "component-types",
+   "component": "Badge",
+   "bytes": 287,
+   "fileAt": "project/components/Badge/Badge.d.ts"
+  },
+  {
+   "path": "project/components/feedback/Badge.jsx",
+   "was": "components/feedback/Badge.jsx",
+   "kind": "component-source",
+   "component": "Badge",
+   "bytes": 741
+  },
+  {
+   "path": "project/components/feedback/Badge.prompt.md",
+   "was": "components/feedback/Badge.prompt.md",
+   "kind": "component-guide",
+   "component": "Badge",
+   "bytes": 253,
+   "fileAt": "project/components/Badge/README.md"
+  },
+  {
+   "path": "project/components/feedback/eyebrow-badge.card.html",
+   "was": "components/feedback/eyebrow-badge.card.html",
+   "kind": "showcase-page",
+   "group": "Components",
+   "bytes": 1351,
+   "fileAt": "project/components/EyebrowBadge/preview.html",
+   "refs": [
+    {
+     "as": "../../styles.css",
+     "to": "project/styles.css",
+     "exists": true
+    },
+    {
+     "as": "../../_ds_bundle.js",
+     "to": "project/_ds_bundle.js",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "path": "project/components/marketing/ProductCard.d.ts",
+   "was": "components/marketing/ProductCard.d.ts",
+   "kind": "component-types",
+   "component": "ProductCard",
+   "bytes": 382,
+   "fileAt": "project/components/ProductCard/ProductCard.d.ts"
+  },
+  {
+   "path": "project/components/marketing/ProductCard.jsx",
+   "was": "components/marketing/ProductCard.jsx",
+   "kind": "component-source",
+   "component": "ProductCard",
+   "bytes": 1394
+  },
+  {
+   "path": "project/components/marketing/ProductCard.prompt.md",
+   "was": "components/marketing/ProductCard.prompt.md",
+   "kind": "component-guide",
+   "component": "ProductCard",
+   "bytes": 466,
+   "fileAt": "project/components/ProductCard/README.md"
+  },
+  {
+   "path": "project/components/marketing/product-card.card.html",
+   "was": "components/marketing/product-card.card.html",
+   "kind": "showcase-page",
+   "group": "Components",
+   "bytes": 1727,
+   "fileAt": "project/components/ProductCard2/preview.html",
+   "refs": [
+    {
+     "as": "../../styles.css",
+     "to": "project/styles.css",
+     "exists": true
+    },
+    {
+     "as": "../../_ds_bundle.js",
+     "to": "project/_ds_bundle.js",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "path": "project/components/navigation/Footer.d.ts",
+   "was": "components/navigation/Footer.d.ts",
+   "kind": "component-types",
+   "component": "Footer",
+   "bytes": 284,
+   "fileAt": "project/components/Footer/Footer.d.ts"
+  },
+  {
+   "path": "project/components/navigation/Footer.jsx",
+   "was": "components/navigation/Footer.jsx",
+   "kind": "component-source",
+   "component": "Footer",
+   "bytes": 2758
+  },
+  {
+   "path": "project/components/navigation/Footer.prompt.md",
+   "was": "components/navigation/Footer.prompt.md",
+   "kind": "component-guide",
+   "component": "Footer",
+   "bytes": 344,
+   "fileAt": "project/components/Footer/README.md"
+  },
+  {
+   "path": "project/components/navigation/NavHeader.d.ts",
+   "was": "components/navigation/NavHeader.d.ts",
+   "kind": "component-types",
+   "component": "NavHeader",
+   "bytes": 497,
+   "fileAt": "project/components/NavHeader/NavHeader.d.ts"
+  },
+  {
+   "path": "project/components/navigation/NavHeader.jsx",
+   "was": "components/navigation/NavHeader.jsx",
+   "kind": "component-source",
+   "component": "NavHeader",
+   "bytes": 1710
+  },
+  {
+   "path": "project/components/navigation/NavHeader.prompt.md",
+   "was": "components/navigation/NavHeader.prompt.md",
+   "kind": "component-guide",
+   "component": "NavHeader",
+   "bytes": 365,
+   "fileAt": "project/components/NavHeader/README.md"
+  },
+  {
+   "path": "project/components/navigation/footer.card.html",
+   "was": "components/navigation/footer.card.html",
+   "kind": "component-card",
+   "component": "Footer",
+   "group": "Components",
+   "bytes": 1041,
+   "fileAt": "project/components/Footer/preview.html",
+   "refs": [
+    {
+     "as": "../../styles.css",
+     "to": "project/styles.css",
+     "exists": true
+    },
+    {
+     "as": "../../_ds_bundle.js",
+     "to": "project/_ds_bundle.js",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "path": "project/components/navigation/nav-header.card.html",
+   "was": "components/navigation/nav-header.card.html",
+   "kind": "showcase-page",
+   "group": "Components",
+   "bytes": 1347,
+   "fileAt": "project/components/NavHeader2/preview.html",
+   "refs": [
+    {
+     "as": "../../styles.css",
+     "to": "project/styles.css",
+     "exists": true
+    },
+    {
+     "as": "../../_ds_bundle.js",
+     "to": "project/_ds_bundle.js",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "path": "project/exports/Brand Identity Board (source).html",
+   "was": "exports/Brand Identity Board (source).html",
+   "kind": "page",
+   "bytes": 3050,
+   "refs": [
+    {
+     "as": "../styles.css",
+     "to": "project/styles.css",
+     "exists": true
+    },
+    {
+     "as": "../assets/logo/fabricville-logo-on-brown.jpg",
+     "to": "project/assets/logo/fabricville-logo-on-brown.jpg",
+     "exists": true
+    },
+    {
+     "as": "../assets/logo/fabricville-logo-alt.jpg",
+     "to": "project/assets/logo/fabricville-logo-alt.jpg",
+     "exists": true
+    },
+    {
+     "as": "../assets/logo/logo-emblem-only.jpg",
+     "to": "project/assets/logo/logo-emblem-only.jpg",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "path": "project/exports/Fabricville Brand Identity Board.html",
+   "was": "exports/Fabricville Brand Identity Board.html",
+   "kind": "page",
+   "bytes": 1513634
+  },
+  {
+   "path": "project/guidelines/brand-divider.html",
+   "was": "guidelines/brand-divider.html",
+   "kind": "foundations-page",
+   "group": "Brand",
+   "bytes": 602,
+   "refs": [
+    {
+     "as": "../styles.css",
+     "to": "project/styles.css",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "path": "project/guidelines/brand-imagery.html",
+   "was": "guidelines/brand-imagery.html",
+   "kind": "foundations-page",
+   "group": "Brand",
+   "bytes": 577,
+   "refs": [
+    {
+     "as": "../styles.css",
+     "to": "project/styles.css",
+     "exists": true
+    },
+    {
+     "as": "../assets/imagery/ideas-2.jpg",
+     "to": "project/assets/imagery/ideas-2.jpg",
+     "exists": true
+    },
+    {
+     "as": "../assets/imagery/kalakriti-1.jpg",
+     "to": "project/assets/imagery/kalakriti-1.jpg",
+     "exists": true
+    },
+    {
+     "as": "../assets/imagery/villa-1.jpg",
+     "to": "project/assets/imagery/villa-1.jpg",
+     "exists": true
+    },
+    {
+     "as": "../assets/imagery/aurelia.jpg",
+     "to": "project/assets/imagery/aurelia.jpg",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "path": "project/guidelines/brand-logo.html",
+   "was": "guidelines/brand-logo.html",
+   "kind": "foundations-page",
+   "group": "Brand",
+   "bytes": 654,
+   "refs": [
+    {
+     "as": "../styles.css",
+     "to": "project/styles.css",
+     "exists": true
+    },
+    {
+     "as": "../assets/logo/logo-emblem-only.jpg",
+     "to": "project/assets/logo/logo-emblem-only.jpg",
+     "exists": true
+    },
+    {
+     "as": "../assets/logo/fabricville-logo-on-brown.jpg",
+     "to": "project/assets/logo/fabricville-logo-on-brown.jpg",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "path": "project/guidelines/brand-shadows.html",
+   "was": "guidelines/brand-shadows.html",
+   "kind": "foundations-page",
+   "group": "Brand",
+   "bytes": 909,
+   "refs": [
+    {
+     "as": "../styles.css",
+     "to": "project/styles.css",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "path": "project/guidelines/color-accents.html",
+   "was": "guidelines/color-accents.html",
+   "kind": "foundations-page",
+   "group": "Colors",
+   "bytes": 1223,
+   "refs": [
+    {
+     "as": "../styles.css",
+     "to": "project/styles.css",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "path": "project/guidelines/color-brown.html",
+   "was": "guidelines/color-brown.html",
+   "kind": "foundations-page",
+   "group": "Colors",
+   "bytes": 1231,
+   "refs": [
+    {
+     "as": "../styles.css",
+     "to": "project/styles.css",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "path": "project/guidelines/color-neutrals.html",
+   "was": "guidelines/color-neutrals.html",
+   "kind": "foundations-page",
+   "group": "Colors",
+   "bytes": 1097,
+   "refs": [
+    {
+     "as": "../styles.css",
+     "to": "project/styles.css",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "path": "project/guidelines/color-semantic.html",
+   "was": "guidelines/color-semantic.html",
+   "kind": "foundations-page",
+   "group": "Colors",
+   "bytes": 1552,
+   "refs": [
+    {
+     "as": "../styles.css",
+     "to": "project/styles.css",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "path": "project/guidelines/spacing-scale.html",
+   "was": "guidelines/spacing-scale.html",
+   "kind": "foundations-page",
+   "group": "Spacing",
+   "bytes": 1231,
+   "refs": [
+    {
+     "as": "../styles.css",
+     "to": "project/styles.css",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "path": "project/guidelines/spacing-section.html",
+   "was": "guidelines/spacing-section.html",
+   "kind": "foundations-page",
+   "group": "Spacing",
+   "bytes": 791,
+   "refs": [
+    {
+     "as": "../styles.css",
+     "to": "project/styles.css",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "path": "project/guidelines/type-display.html",
+   "was": "guidelines/type-display.html",
+   "kind": "foundations-page",
+   "group": "Type",
+   "bytes": 617,
+   "refs": [
+    {
+     "as": "../styles.css",
+     "to": "project/styles.css",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "path": "project/guidelines/type-scale.html",
+   "was": "guidelines/type-scale.html",
+   "kind": "foundations-page",
+   "group": "Type",
+   "bytes": 1142,
+   "refs": [
+    {
+     "as": "../styles.css",
+     "to": "project/styles.css",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "path": "project/guidelines/type-ui.html",
+   "was": "guidelines/type-ui.html",
+   "kind": "foundations-page",
+   "group": "Type",
+   "bytes": 815,
+   "refs": [
+    {
+     "as": "../styles.css",
+     "to": "project/styles.css",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "path": "project/styles.css",
+   "was": "styles.css",
+   "kind": "global-stylesheet",
+   "bytes": 318,
+   "unread": true,
+   "alsoReadAs": "project/components/bundle.css",
+   "refs": [
+    {
+     "as": "tokens/colors.css",
+     "to": "project/tokens/colors.css",
+     "exists": true
+    },
+    {
+     "as": "tokens/typography.css",
+     "to": "project/tokens/typography.css",
+     "exists": true
+    },
+    {
+     "as": "tokens/spacing.css",
+     "to": "project/tokens/spacing.css",
+     "exists": true
+    },
+    {
+     "as": "tokens/effects.css",
+     "to": "project/tokens/effects.css",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "path": "project/templates/brand-identity-board/BrandIdentityBoard.dc.html",
+   "was": "templates/brand-identity-board/BrandIdentityBoard.dc.html",
+   "kind": "kit-piece",
+   "template": "Brand Identity Board",
+   "bytes": 3046,
+   "refs": [
+    {
+     "as": "./support.js",
+     "to": "project/templates/brand-identity-board/support.js",
+     "exists": true
+    },
+    {
+     "as": "./ds-base.js",
+     "to": "project/templates/brand-identity-board/ds-base.js",
+     "exists": true
+    },
+    {
+     "as": "../../assets/logo/fabricville-logo-on-brown.jpg",
+     "to": "project/assets/logo/fabricville-logo-on-brown.jpg",
+     "exists": true
+    },
+    {
+     "as": "../../assets/logo/fabricville-logo-alt.jpg",
+     "to": "project/assets/logo/fabricville-logo-alt.jpg",
+     "exists": true
+    },
+    {
+     "as": "../../assets/logo/logo-emblem-only.jpg",
+     "to": "project/assets/logo/logo-emblem-only.jpg",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "path": "project/templates/brand-identity-board/ds-base.js",
+   "was": "templates/brand-identity-board/ds-base.js",
+   "kind": "kit-piece",
+   "template": "Brand Identity Board",
+   "bytes": 990
+  },
+  {
+   "path": "project/templates/brand-identity-board/support.js",
+   "was": "templates/brand-identity-board/support.js",
+   "kind": "kit-piece",
+   "template": "Brand Identity Board",
+   "bytes": 66404
+  },
+  {
+   "path": "project/templates/brand-pattern/BrandPattern.dc.html",
+   "was": "templates/brand-pattern/BrandPattern.dc.html",
+   "kind": "kit-piece",
+   "template": "Brand Pattern / Texture",
+   "bytes": 860,
+   "refs": [
+    {
+     "as": "./support.js",
+     "to": "project/templates/brand-pattern/support.js",
+     "exists": true
+    },
+    {
+     "as": "./ds-base.js",
+     "to": "project/templates/brand-pattern/ds-base.js",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "path": "project/templates/brand-pattern/ds-base.js",
+   "was": "templates/brand-pattern/ds-base.js",
+   "kind": "kit-piece",
+   "template": "Brand Pattern / Texture",
+   "bytes": 990
+  },
+  {
+   "path": "project/templates/brand-pattern/support.js",
+   "was": "templates/brand-pattern/support.js",
+   "kind": "kit-piece",
+   "template": "Brand Pattern / Texture",
+   "bytes": 66404
+  },
+  {
+   "path": "project/templates/brochure-cover/BrochureCover.dc.html",
+   "was": "templates/brochure-cover/BrochureCover.dc.html",
+   "kind": "kit-piece",
+   "template": "Brochure / Catalog Cover",
+   "bytes": 1498,
+   "refs": [
+    {
+     "as": "./support.js",
+     "to": "project/templates/brochure-cover/support.js",
+     "exists": true
+    },
+    {
+     "as": "./ds-base.js",
+     "to": "project/templates/brochure-cover/ds-base.js",
+     "exists": true
+    },
+    {
+     "as": "../../assets/imagery/villa-1.jpg",
+     "to": "project/assets/imagery/villa-1.jpg",
+     "exists": true
+    },
+    {
+     "as": "../../assets/logo/fabricville-logo-on-brown.jpg",
+     "to": "project/assets/logo/fabricville-logo-on-brown.jpg",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "path": "project/templates/brochure-cover/ds-base.js",
+   "was": "templates/brochure-cover/ds-base.js",
+   "kind": "kit-piece",
+   "template": "Brochure / Catalog Cover",
+   "bytes": 990
+  },
+  {
+   "path": "project/templates/brochure-cover/support.js",
+   "was": "templates/brochure-cover/support.js",
+   "kind": "kit-piece",
+   "template": "Brochure / Catalog Cover",
+   "bytes": 66404
+  },
+  {
+   "path": "project/templates/email-signature/EmailSignature.dc.html",
+   "was": "templates/email-signature/EmailSignature.dc.html",
+   "kind": "kit-piece",
+   "template": "Email Signature Banner",
+   "bytes": 1623,
+   "refs": [
+    {
+     "as": "./support.js",
+     "to": "project/templates/email-signature/support.js",
+     "exists": true
+    },
+    {
+     "as": "./ds-base.js",
+     "to": "project/templates/email-signature/ds-base.js",
+     "exists": true
+    },
+    {
+     "as": "../../assets/logo/fabricville-logo-alt.jpg",
+     "to": "project/assets/logo/fabricville-logo-alt.jpg",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "path": "project/templates/email-signature/ds-base.js",
+   "was": "templates/email-signature/ds-base.js",
+   "kind": "kit-piece",
+   "template": "Email Signature Banner",
+   "bytes": 990
+  },
+  {
+   "path": "project/templates/email-signature/support.js",
+   "was": "templates/email-signature/support.js",
+   "kind": "kit-piece",
+   "template": "Email Signature Banner",
+   "bytes": 66404
+  },
+  {
+   "path": "project/templates/envelope/Envelope.dc.html",
+   "was": "templates/envelope/Envelope.dc.html",
+   "kind": "kit-piece",
+   "template": "Envelope",
+   "bytes": 1160,
+   "refs": [
+    {
+     "as": "./support.js",
+     "to": "project/templates/envelope/support.js",
+     "exists": true
+    },
+    {
+     "as": "./ds-base.js",
+     "to": "project/templates/envelope/ds-base.js",
+     "exists": true
+    },
+    {
+     "as": "../../assets/logo/fabricville-logo-alt.jpg",
+     "to": "project/assets/logo/fabricville-logo-alt.jpg",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "path": "project/templates/envelope/ds-base.js",
+   "was": "templates/envelope/ds-base.js",
+   "kind": "kit-piece",
+   "template": "Envelope",
+   "bytes": 990
+  },
+  {
+   "path": "project/templates/envelope/support.js",
+   "was": "templates/envelope/support.js",
+   "kind": "kit-piece",
+   "template": "Envelope",
+   "bytes": 66404
+  },
+  {
+   "path": "project/templates/fabric-swatch/FabricSwatch.dc.html",
+   "was": "templates/fabric-swatch/FabricSwatch.dc.html",
+   "kind": "kit-piece",
+   "template": "Fabric Swatch Card & Swing Tag",
+   "bytes": 1825,
+   "refs": [
+    {
+     "as": "./support.js",
+     "to": "project/templates/fabric-swatch/support.js",
+     "exists": true
+    },
+    {
+     "as": "./ds-base.js",
+     "to": "project/templates/fabric-swatch/ds-base.js",
+     "exists": true
+    },
+    {
+     "as": "../../assets/logo/logo-emblem-only.jpg",
+     "to": "project/assets/logo/logo-emblem-only.jpg",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "path": "project/templates/fabric-swatch/ds-base.js",
+   "was": "templates/fabric-swatch/ds-base.js",
+   "kind": "kit-piece",
+   "template": "Fabric Swatch Card & Swing Tag",
+   "bytes": 990
+  },
+  {
+   "path": "project/templates/fabric-swatch/support.js",
+   "was": "templates/fabric-swatch/support.js",
+   "kind": "kit-piece",
+   "template": "Fabric Swatch Card & Swing Tag",
+   "bytes": 66404
+  },
+  {
+   "path": "project/templates/letterhead/Letterhead.dc.html",
+   "was": "templates/letterhead/Letterhead.dc.html",
+   "kind": "kit-piece",
+   "template": "Letterhead",
+   "bytes": 1699,
+   "refs": [
+    {
+     "as": "./support.js",
+     "to": "project/templates/letterhead/support.js",
+     "exists": true
+    },
+    {
+     "as": "./ds-base.js",
+     "to": "project/templates/letterhead/ds-base.js",
+     "exists": true
+    },
+    {
+     "as": "../../assets/logo/fabricville-logo-alt.jpg",
+     "to": "project/assets/logo/fabricville-logo-alt.jpg",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "path": "project/templates/letterhead/ds-base.js",
+   "was": "templates/letterhead/ds-base.js",
+   "kind": "kit-piece",
+   "template": "Letterhead",
+   "bytes": 990
+  },
+  {
+   "path": "project/templates/letterhead/support.js",
+   "was": "templates/letterhead/support.js",
+   "kind": "kit-piece",
+   "template": "Letterhead",
+   "bytes": 66404
+  },
+  {
+   "path": "project/templates/social-media-kit/SocialMediaKit.dc.html",
+   "was": "templates/social-media-kit/SocialMediaKit.dc.html",
+   "kind": "kit-piece",
+   "template": "Social Media Kit",
+   "bytes": 2997,
+   "refs": [
+    {
+     "as": "./support.js",
+     "to": "project/templates/social-media-kit/support.js",
+     "exists": true
+    },
+    {
+     "as": "./ds-base.js",
+     "to": "project/templates/social-media-kit/ds-base.js",
+     "exists": true
+    },
+    {
+     "as": "../../assets/imagery/kalakriti-1.jpg",
+     "to": "project/assets/imagery/kalakriti-1.jpg",
+     "exists": true
+    },
+    {
+     "as": "../../assets/imagery/ideas-1.jpg",
+     "to": "project/assets/imagery/ideas-1.jpg",
+     "exists": true
+    },
+    {
+     "as": "../../assets/imagery/villa-1.jpg",
+     "to": "project/assets/imagery/villa-1.jpg",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "path": "project/templates/social-media-kit/ds-base.js",
+   "was": "templates/social-media-kit/ds-base.js",
+   "kind": "kit-piece",
+   "template": "Social Media Kit",
+   "bytes": 990
+  },
+  {
+   "path": "project/templates/social-media-kit/support.js",
+   "was": "templates/social-media-kit/support.js",
+   "kind": "kit-piece",
+   "template": "Social Media Kit",
+   "bytes": 66404
+  },
+  {
+   "path": "project/templates/storefront-signage/StorefrontSignage.dc.html",
+   "was": "templates/storefront-signage/StorefrontSignage.dc.html",
+   "kind": "kit-piece",
+   "template": "Storefront Signage",
+   "bytes": 1514,
+   "refs": [
+    {
+     "as": "./support.js",
+     "to": "project/templates/storefront-signage/support.js",
+     "exists": true
+    },
+    {
+     "as": "./ds-base.js",
+     "to": "project/templates/storefront-signage/ds-base.js",
+     "exists": true
+    },
+    {
+     "as": "../../assets/imagery/villa-2.jpg",
+     "to": "project/assets/imagery/villa-2.jpg",
+     "exists": true
+    },
+    {
+     "as": "../../assets/imagery/ideas-2.jpg",
+     "to": "project/assets/imagery/ideas-2.jpg",
+     "exists": true
+    },
+    {
+     "as": "../../assets/imagery/aurelia.jpg",
+     "to": "project/assets/imagery/aurelia.jpg",
+     "exists": true
+    },
+    {
+     "as": "../../assets/logo/fabricville-logo-on-brown.jpg",
+     "to": "project/assets/logo/fabricville-logo-on-brown.jpg",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "path": "project/templates/storefront-signage/ds-base.js",
+   "was": "templates/storefront-signage/ds-base.js",
+   "kind": "kit-piece",
+   "template": "Storefront Signage",
+   "bytes": 990
+  },
+  {
+   "path": "project/templates/storefront-signage/support.js",
+   "was": "templates/storefront-signage/support.js",
+   "kind": "kit-piece",
+   "template": "Storefront Signage",
+   "bytes": 66404
+  },
+  {
+   "path": "project/templates/visiting-card/VisitingCard.dc.html",
+   "was": "templates/visiting-card/VisitingCard.dc.html",
+   "kind": "kit-piece",
+   "template": "Visiting Card",
+   "bytes": 1766,
+   "refs": [
+    {
+     "as": "./support.js",
+     "to": "project/templates/visiting-card/support.js",
+     "exists": true
+    },
+    {
+     "as": "./ds-base.js",
+     "to": "project/templates/visiting-card/ds-base.js",
+     "exists": true
+    },
+    {
+     "as": "../../assets/logo/fabricville-logo-on-brown.jpg",
+     "to": "project/assets/logo/fabricville-logo-on-brown.jpg",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "path": "project/templates/visiting-card/ds-base.js",
+   "was": "templates/visiting-card/ds-base.js",
+   "kind": "kit-piece",
+   "template": "Visiting Card",
+   "bytes": 990
+  },
+  {
+   "path": "project/templates/visiting-card/support.js",
+   "was": "templates/visiting-card/support.js",
+   "kind": "kit-piece",
+   "template": "Visiting Card",
+   "bytes": 66404
+  },
+  {
+   "path": "project/tokens/colors.css",
+   "was": "tokens/colors.css",
+   "kind": "global-stylesheet",
+   "bytes": 2736
+  },
+  {
+   "path": "project/tokens/effects.css",
+   "was": "tokens/effects.css",
+   "kind": "global-stylesheet",
+   "bytes": 1398
+  },
+  {
+   "path": "project/tokens/spacing.css",
+   "was": "tokens/spacing.css",
+   "kind": "global-stylesheet",
+   "bytes": 522
+  },
+  {
+   "path": "project/tokens/typography.css",
+   "was": "tokens/typography.css",
+   "kind": "global-stylesheet",
+   "bytes": 3231
+  },
+  {
+   "path": "project/ui_kits/website/HomePage.jsx",
+   "was": "ui_kits/website/HomePage.jsx",
+   "kind": "kit-piece",
+   "bytes": 8641
+  },
+  {
+   "path": "project/ui_kits/website/index.html",
+   "was": "ui_kits/website/index.html",
+   "kind": "kit-piece",
+   "group": "Website",
+   "bytes": 2255,
+   "refs": [
+    {
+     "as": "../../styles.css",
+     "to": "project/styles.css",
+     "exists": true
+    },
+    {
+     "as": "../../_ds_bundle.js",
+     "to": "project/_ds_bundle.js",
+     "exists": true
+    },
+    {
+     "as": "HomePage.jsx",
+     "to": "project/ui_kits/website/HomePage.jsx",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "path": "project/uploads/Cover 1.jpg",
+   "was": "uploads/Cover 1.jpg",
+   "kind": "image",
+   "bytes": 98884
+  },
+  {
+   "path": "project/uploads/Fabricville Logo.JPG",
+   "was": "uploads/Fabricville Logo.JPG",
+   "kind": "image",
+   "bytes": 19366
+  },
+  {
+   "path": "project/uploads/Leterhead.jpg",
+   "was": "uploads/Leterhead.jpg",
+   "kind": "image",
+   "bytes": 257979
+  },
+  {
+   "path": "project/uploads/Sign Board Design.pdf",
+   "was": "uploads/Sign Board Design.pdf",
+   "kind": "document",
+   "bytes": 442950
+  },
+  {
+   "path": "project/uploads/Untitled-1.jpg",
+   "was": "uploads/Untitled-1.jpg",
+   "kind": "image",
+   "bytes": 674369
+  }
+ ],
+ "written": [
+  {
+   "path": "project/README.md",
+   "bytes": 18374,
+   "was": "readme.md",
+   "appended": "the migrated section; the author’s text above it is as it was (an earlier generated tail or migrated section, if there was one, was cut)"
+  },
+  {
+   "path": "project/assets/notes/COMPONENTS.md",
+   "bytes": 1529
+  },
+  {
+   "path": "project/assets/notes/MIGRATION-REPORT.md",
+   "bytes": 4521
+  },
+  {
+   "path": "project/migration-map.json"
+  }
+ ],
+ "byTheType": [
+  "project/manifest.json"
+ ],
+ "setAside": [],
+ "notCarried": []
+}
